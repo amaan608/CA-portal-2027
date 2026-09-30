@@ -40,7 +40,7 @@
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
     transition: all 0.3s ease;
     width: 280px;
-    height: 550px;
+    min-height: 550px;
     display: flex;
     flex-direction: column;
 }
@@ -51,10 +51,10 @@
     border-color: #ffcc00;
 }
 
-/* Contact image styling - rectangular */
+/* Keep each head's image and contact details together. */
 .contact-image {
     width: 100%;
-    height: 370px;
+    height: 180px;
     overflow: hidden;
     position: relative;
 }
@@ -76,16 +76,25 @@
     flex: 1;
     display: flex;
     flex-direction: column;
-    justify-content: center;
     text-align: center;
     background: #ffffff;
+    gap: 1.5rem;
+}
+
+.contact-person {
+    min-width: 0;
+}
+
+.contact-person + .contact-person {
+    border-top: 1px solid #e6b800;
+    padding-top: 1.5rem;
 }
 
 .contact-info h3 {
     color: #2c3e50;
     font-size: 1.3rem;
     font-weight: 700;
-    margin: 0 0 0.5rem 0;
+    margin: 0.75rem 0 0.5rem 0;
     text-transform: uppercase;
     letter-spacing: 0.5px;
     line-height: 1.2;
@@ -140,7 +149,7 @@
     .contact-card {
         width: 100%;
         max-width: 300px;
-        height: 520px;
+        min-height: 0;
         padding: 20px;
         text-align: center;
         padding: 0;
@@ -154,7 +163,7 @@
     }
     
     .contact-image {
-        height: 520px;
+        height: 180px;
     }
     
     .contact-info {
