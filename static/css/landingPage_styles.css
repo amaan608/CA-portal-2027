@@ -570,24 +570,25 @@
 
 /* SPONSOR SECTION */
 .sponsorSection {
-  min-height: 280px;
-  padding: 40px 20px;
+  min-height: 0;
+  padding: 12px 20px;
   background-color: transparent;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 30px;
+  gap: 6px;
 }
 
 .sponsorHeading {
   font-family: 'VastagoGrotesk', sans-serif;
-  font-size: 52px;
+  font-size: 32px;
+  line-height: 1.1;
   font-weight: 900;
   color: #000000;
   text-align: center;
   margin: 0;
-  margin-top: 3.25rem;
+  margin-top: 0;
 }
 
 .sponsorLogo {
@@ -599,18 +600,18 @@
 }
 
 .sponsorImg {
-  width: 70%;
+  width: 140px;
   max-width: 70%;
-  max-height: 300px;
+  max-height: 90px;
   height: auto;
   opacity: 4;
   object-fit: contain;
   border-radius: 12px;
 }
 
-.sponsorSubheading{
-  margin-top: -2rem;
-  font-size: 1.5rem;
+.sponsorSubheading {
+  margin: 0;
+  font-size: 1rem;
 }
 
 .fun-fact{
@@ -627,36 +628,31 @@
 /* RESPONSIVE SPONSOR SECTION */
 @media screen and (max-width: 900px) {
   .sponsorSection {
-    min-height: 250px;
-    padding: 35px 20px;
-    gap: 25px;
+    min-height: 0;
+    padding: 12px 20px;
+    gap: 6px;
   }
 
   .sponsorHeading {
-    font-size: 2.5rem;
+    font-size: 1.7rem;
     letter-spacing: 1.5px;
   }
 }
 
 @media screen and (max-width: 600px) {
   .sponsorSection {
-    min-height: 200px;
-    padding: 30px 15px;
-    gap: 20px;
+    min-height: 0;
+    padding: 10px 15px;
+    gap: 5px;
   }
 
   .sponsorHeading {
-    font-size: 2rem;
+    font-size: 1.4rem;
     letter-spacing: 1px;
   }
 
   .sponsorImg {
     border-radius: 8px;
-  }
-
-  .sponsorSubheading{
-    margin-top: -1.5rem;
-    font-size: 1rem;
   }
 }
 
